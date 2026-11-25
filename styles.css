@@ -549,3 +549,16 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
 /* A grid item would otherwise grow to the diagram's 480px minimum and push the page sideways on phones. */
 .study-full>*,.study>*,.case>*{min-width:0}
 @media(max-width:900px){.study-full,.study,.thesis-line,.sub-head{grid-template-columns:minmax(0,1fr)}}
+/* Short laptop windows: keep each project card shorter than the window so the cards still stack. */
+@media(min-width:901px) and (max-height:900px){
+  .case{padding:clamp(20px,2.2vw,32px);gap:clamp(24px,3vw,44px)}
+  .case h3{font-size:clamp(26px,2.4vw,36px)}
+  .case-meta{margin-top:8px}
+  .case-lead{margin-top:14px;font-size:16px;line-height:1.5}
+  .case-facts{margin-top:16px}
+  .case-facts>div{padding:8px 0}
+  .case-facts dd{font-size:13.5px;line-height:1.55}
+  .case-text{margin-top:10px;font-size:14px;line-height:1.6}
+  .tech{padding-top:12px}
+  .case-figure{padding:clamp(14px,1.6vw,24px);gap:14px}
+}
