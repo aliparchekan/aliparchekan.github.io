@@ -34,7 +34,7 @@
      "url": "https://aliparchekan.github.io/",
      "name": "Ali Parchekani — AI/ML Engineer & Researcher",
      "inLanguage": "en",
-     "dateModified": "2026-11-19",
+     "dateModified": "2026-12-05",
      "mainEntity": {
       "@id": "https://aliparchekan.github.io/#person"
      },
@@ -178,7 +178,7 @@
   </div>
   <div class="about-body">
     <p class="lede">I am an AI/ML engineer and a PhD candidate in Electrical and Computer Engineering at the University of Toronto.</p>
-    <p>Right now I am an intern engineer at Huawei Technologies Canada, on the openJiuwen agent platform. I build tools for AI agents. The largest is a system that tests agent workflows, finds their faulty steps and gets them repaired. I also built a desktop-control tool for agent-core, a gaze and voice plugin for the WorkSwarm client, a financial filing screening workflow, an SEC EDGAR connector that works through MCP and a visual editor for openJiuwen workflows, and I fixed defects in the openJiuwen SDK.</p>
+    <p>Right now I am an intern engineer at Huawei Technologies Canada, on the openJiuwen agent platform. I build tools for AI agents. The largest is a system that tests agent workflows, finds their faulty steps and gets them repaired. I also built a desktop-control tool for agent-core, a gaze and voice plugin for the WorkSwarm client, a financial filing screening workflow, an SEC EDGAR connector that works through MCP and a visual editor for openJiuwen workflows, and I fixed defects in the openJiuwen SDK. Most recently I built the host of OpenVoice, an open-source voice assistant that runs on one Mac.</p>
     <p>Before the PhD I was a data scientist at HARA AI in Tehran. I built the Persian language understanding service for an automated call center there and took it to production.</p>
     <p>My PhD research is on reconfigurable intelligent surfaces for wireless sensing. I work on how to configure a surface so that a scene is easier to estimate, how to keep a radar target visible when other radars interfere, and when surface control can mislead a radar. I have published four IEEE conference papers on this, and a fifth was accepted at IEEE ISAC 2026.</p>
     <p>I have also been teaching for several years. I started as a teaching assistant in the second year of my undergrad, and since 2024 I have been a course instructor at the University of Toronto International Summer Academy at New College.</p>
@@ -326,6 +326,7 @@
       <h3>More from the internship</h3>
       <p class="ledger-note">Huawei Technologies Canada · 2026</p>
       <ul>
+        <li><h4><a href="https://github.com/ThinkFlowLab/OpenVoice/pull/3">OpenVoice host <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></h4><p>OpenVoice is an open-source voice assistant that runs speech recognition and a language model on one Mac, so no audio leaves the device. It is a team project, and the host is my part. It serves dictation, translation, spoken answers and hands-free listening over HTTP and WebSocket, and it asks you before any tool takes an action. A dictated sentence comes back as clean text in about 0.3 seconds. I also added live speaker labels with a streaming diarization model. On a 36-minute, four-person meeting from the public AMI corpus, the labelling error fell from 46% to 18% against the per-sentence method it replaced. I opened the host upstream as a pull request with 145 automated tests.</p></li>
         <li><h4><a href="https://github.com/aliparchekan/openjiuwen-enterprise-screening">Financial filing screening <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></h4><p>A workflow that reads a company filing, retrieves the relevant passages with BM25, and extracts the figures with an LLM that has to cite its source. The financial checks are then computed in plain Python and give a pass, review or reject decision. On real 10-K filings, every screening that completed matched the companies' own XBRL figures, and fixing the defects that real filings exposed raised retrieval recall from 77% to 100%. I packaged it as a WorkSwarm plugin for SEC filings and opened it upstream as a pull request.</p></li>
         <li><h4>SEC EDGAR connector</h4><p>A connector in standard-library Python that gives agents read-only access to company filings and XBRL financial facts through MCP, with one rate limiter shared by all tools. At the time, none of the 492 assets on the platform's hub fetched data from EDGAR.</p></li>
         <li><h4>Visual workflow editor</h4><p>An editor for building openJiuwen workflows visually, on a FastAPI backend. It generates Python code from the graph, draws it with the SDK, and checks its structure with lint rules that I matched against the SDK's actual behaviour.</p></li>
@@ -506,6 +507,7 @@
             <li>On 100 incorrect programs from the public TestCase-Eval benchmark, it exposed 2.2 times as many faults as the model alone. On held-out workflows, the accepted repairs raised correct outputs from 84% to 96%.</li>
             <li>I built a desktop-control tool for agent-core, opened upstream with more than 1,200 passing tests, and a gaze and voice plugin that is published on the openJiuwen Agentic Hub.</li>
             <li>I wrote an SEC EDGAR connector that works through MCP, and fixed defects in the openJiuwen SDK with regression tests. One fix is merged into the SDK's development branch.</li>
+            <li>I built the host of OpenVoice, an open-source voice assistant that runs on one Mac, and opened it upstream as a pull request with 145 automated tests.</li>
           </ul>
           <small>Contract assignment via Adecco.</small>
         </div>
@@ -599,7 +601,7 @@
         <dl class="tools">
           <div><dt>Agents</dt><dd>LangGraph, OpenAI Agents SDK, CrewAI, MCP, FastMCP, tool calling, structured outputs</dd></div>
           <div><dt>Machine learning</dt><dd>PyTorch, scikit-learn, TensorFlow, Transformers, pandas, NumPy, SciPy, PySpark</dd></div>
-          <div><dt>Engineering</dt><dd>FastAPI, Docker, AWS, Terraform, MLflow, Weights &amp; Biases, Hydra</dd></div>
+          <div><dt>Engineering</dt><dd>FastAPI, WebSockets, vLLM, Docker, AWS, Terraform, MLflow, Weights &amp; Biases, Hydra</dd></div>
           <div><dt>Signal processing</dt><dd>OFDM radar, direction-of-arrival estimation, range-Doppler analysis, RIS optimization</dd></div>
           <div><dt>Languages</dt><dd>Python, C++, TypeScript, JavaScript, MATLAB, SQL, LaTeX</dd></div>
         </dl>
