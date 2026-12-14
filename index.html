@@ -193,11 +193,30 @@
 <section class="work shell" id="work" aria-labelledby="work-title">
   <div class="section-head">
     <h2 id="work-title">Selected work</h2>
-    <p>Four projects in more detail. The rest are listed below them.</p>
+    <p>Five projects in more detail. The rest are listed below them.</p>
   </div>
 
   <div class="cases">
     <article class="case case-video" style="--i:0">
+      <div class="case-copy">
+        <h3>OpenVoice</h3>
+        <p class="case-meta">Open-source voice assistant · Huawei internship · 2026</p>
+        <p class="case-lead">A voice assistant for macOS that runs speech recognition and a language model on your own Mac, so by default no audio leaves the device.</p>
+        <p class="case-text">OpenVoice is a team project, and the host is my part. It is the service behind the app that turns speech into clean text, translates it and answers by voice. A dictated sentence comes back in about 0.3 seconds, with hesitations dropped and the corrections you speak applied. It can answer from your own notes, and any tool that changes something asks you first.</p>
+        <p class="case-text">The host is merged upstream in more than 50 pull requests, about 6,400 lines of Python with more than 400 automated tests, and it ships in the public macOS releases.</p>
+        <a class="text-link case-link" href="https://github.com/ThinkFlowLab/OpenVoice">OpenVoice on GitHub <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        <p class="tech">Speech recognition / Local language model / WebSocket / MCP / Python</p>
+      </div>
+      <figure class="case-figure fig-video">
+        <video controls playsinline preload="metadata" poster="assets/openvoice-poster.webp" width="1920" height="1080" aria-label="Demo: Ali dictates a message, a pull request comment and a Slack draft by voice, has one translated into Chinese, and holds a spoken conversation with the assistant.">
+          <source src="assets/openvoice-demo.mp4" type="video/mp4">
+          <a href="assets/openvoice-demo.mp4">Download the demo video</a>
+        </video>
+        <figcaption>The demo at normal speed, 3 minutes. I dictate into Messages, GitHub and Slack, have a message translated into Chinese, and talk to the assistant. The Mac app in the recording is the team's work, and the host behind it is mine.</figcaption>
+      </figure>
+    </article>
+
+    <article class="case case-video" style="--i:1">
       <div class="case-copy">
         <h3>WorkSwarm Eye and Voice</h3>
         <p class="case-meta">macOS plugin · Huawei internship · 2026</p>
@@ -216,7 +235,7 @@
       </figure>
     </article>
 
-    <article class="case" style="--i:1">
+    <article class="case" style="--i:2">
       <div class="case-copy">
         <h3>Workflow testing and repair</h3>
         <p class="case-meta">openJiuwen · Huawei internship · 2026</p>
@@ -240,7 +259,7 @@
       </figure>
     </article>
 
-    <article class="case" style="--i:2">
+    <article class="case" style="--i:3">
       <div class="case-copy">
         <h3>Desktop control for agents</h3>
         <p class="case-meta">agent-core · WorkSwarm · Huawei internship · 2026</p>
@@ -277,7 +296,7 @@
       </figure>
     </article>
 
-    <article class="case" style="--i:3">
+    <article class="case" style="--i:4">
       <div class="case-copy">
         <h3>Persian NLP for a call center</h3>
         <p class="case-meta">HARA AI · In production · 2020–2021</p>
@@ -326,7 +345,7 @@
       <h3>More from the internship</h3>
       <p class="ledger-note">Huawei Technologies Canada · 2026</p>
       <ul>
-        <li><h4><a href="https://github.com/ThinkFlowLab/OpenVoice">OpenVoice host <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></h4><p>OpenVoice is an open-source voice assistant for macOS that runs speech recognition and a language model on your own Mac, so by default no audio leaves the device. It is a team project, and the host is my part. It serves dictation, translation, spoken answers and hands-free listening over HTTP and WebSocket, and a dictated sentence comes back as clean text in about 0.3 seconds. The clean-up drops hesitations and applies the corrections you speak mid-sentence. The assistant can answer from your own notes, PDF and Word files, and it says so when they hold no answer. Any tool that changes something asks you first. If you choose, each stage can run on your own server or a cloud model instead. I also added live speaker labels with a streaming diarization model. On a 36-minute, four-person meeting from the public AMI corpus, the labelling error fell from 46% to 18% against the per-sentence method it replaced. The host is merged upstream in more than 50 pull requests, about 6,400 lines of Python with more than 400 automated tests, and it ships in the public macOS releases.</p></li>
+        <li><h4>OpenVoice speaker labels</h4><p>I added live speaker labels to OpenVoice with a streaming diarization model that follows each voice across the session. On a 36-minute, four-person meeting from the public AMI corpus, the labelling error fell from 46% to 18% against the per-sentence method it replaced. I also made each stage able to run on your own server or a cloud model, if you choose that instead of the Mac.</p></li>
         <li><h4><a href="https://github.com/aliparchekan/openjiuwen-enterprise-screening">Financial filing screening <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></h4><p>A workflow that reads a company filing, retrieves the relevant passages with BM25, and extracts the figures with an LLM that has to cite its source. The financial checks are then computed in plain Python and give a pass, review or reject decision. On real 10-K filings, every screening that completed matched the companies' own XBRL figures, and fixing the defects that real filings exposed raised retrieval recall from 77% to 100%. I packaged it as a WorkSwarm plugin for SEC filings and opened it upstream as a pull request.</p></li>
         <li><h4>SEC EDGAR connector</h4><p>A connector in standard-library Python that gives agents read-only access to company filings and XBRL financial facts through MCP, with one rate limiter shared by all tools. At the time, none of the 492 assets on the platform's hub fetched data from EDGAR.</p></li>
         <li><h4>Visual workflow editor</h4><p>An editor for building openJiuwen workflows visually, on a FastAPI backend. It generates Python code from the graph, draws it with the SDK, and checks its structure with lint rules that I matched against the SDK's actual behaviour.</p></li>
